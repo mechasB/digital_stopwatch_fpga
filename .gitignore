@@ -1,0 +1,84 @@
+# ============================================
+# .gitignore dla projektu Quartus 18.1 (FPGA)
+# DE10-Lite / MAX10
+# ============================================
+
+# -----------------------------------------------
+# PLIKI KTÓRE COMMITUJEMY (NIE ignorujemy):
+#   *.vhd          - kod VHDL
+#   *.v            - kod Verilog
+#   *.qpf          - plik projektu Quartus
+#   *.qsf          - ustawienia i piny (constraints)
+#   *.sdc          - timing constraints
+#   *.tcl          - skrypty TCL
+#   *.txt / *.md   - dokumentacja
+# -----------------------------------------------
+
+# ============================================
+# Foldery generowane przez Quartus
+# ============================================
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hps_isw_handoff/
+ipdb/
+qdb/
+tmp-clearbox/
+
+# ============================================
+# Pliki generowane automatycznie
+# ============================================
+
+# Raporty kompilacji
+*.rpt
+*.smsg
+*.summary
+*.pin
+*.sld
+*.qmsg
+
+# Pliki bitstream (duże, generowane przy kompilacji)
+*.sof
+*.pof
+*.jic
+*.rbf
+*.svf
+*.ttf
+*.cdf
+
+# Pliki czasowe i blokady
+*.qws
+*.bak
+*.orig
+*.swp
+*~
+
+# Pliki ModelSim / symulacji
+*.vcd
+*.wlf
+transcript
+vsim.wlf
+modelsim.ini
+work/
+
+# Pliki IP core (generowane przez MegaWizard)
+# Odkomentuj jeśli NIE chcesz commitować IP cores:
+# *.qip
+# *.cmp
+# *_bb.v
+# *.bsf
+
+# Pliki systemu operacyjnego
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================
+# Środowisko programistyczne
+# ============================================
+.vscode/
+.idea/
+*.suo
+*.user
